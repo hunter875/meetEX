@@ -2,7 +2,7 @@
 
 Trợ lý dành cho developer Việt Nam họp với khách nói tiếng Anh: đọc **phụ đề Google Meet**, truy xuất nguồn dự án local, gợi ý câu tiếng Anh A2–B1, giải thích tiếng Việt và soạn báo cáo có bằng chứng.
 
-Repository: [hunter875/meetEX](https://github.com/hunter875/meetEX) (private). [Mục lục tài liệu và trạng thái hiện tại](docs/README.md).
+Repository: [hunter875/meetEX](https://github.com/hunter875/meetEX). [Mục lục tài liệu và trạng thái hiện tại](docs/README.md).
 
 Snapshot kiểm tra hiện tại: **91 backend tests, 13 frontend tests, 3 browser E2E đều pass**; bộ phân loại local đạt **34/34 fixture Anh–Việt**. Đây không phải accuracy họp thật. Bộ phân loại đã có 5 luồng; bảng phương án có trọng số và kiểm tra sai nghĩa đầy đủ còn trong [danh sách ưu tiên](docs/NEXT_PRIORITIES.md).
 
